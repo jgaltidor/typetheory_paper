@@ -23,6 +23,9 @@ The tutorial is split across four repositories. The *type theory tutorial* defin
 | [twelf_slides](https://github.com/jgaltidor/twelf_slides) | Twelf slides: [PDF](https://jgaltidor.github.io/twelf_slides/twelf_slides.pdf) | Slides for the Twelf tutorial, in more detail than section 7 |
 | [twelf_tutorial](https://github.com/jgaltidor/twelf_tutorial) | Twelf source code | The Twelf encoding of MiniLang and its machine-checked type-safety proofs; start here to run the proofs |
 
+> [!TIP]
+> **Learn the proofs with Claude.** If you use [Claude Code](https://claude.com/claude-code), the code repositories include a `/walkthrough` skill: Claude takes you through MiniLang's machine-checked type-safety proofs one step at a time, showing what the proof assistant itself reports at each step and moving your editor there. Start with [twelf_tutorial](https://github.com/jgaltidor/twelf_tutorial#walkthrough), the code that the Twelf tutorial uses. The same proofs in Rocq and Lean have it too: [minilang_rocq](https://github.com/jgaltidor/minilang_rocq#walkthrough) and [minilang_lean](https://github.com/jgaltidor/minilang_lean#walkthrough).
+
 Line numbers that the paper cites in the Twelf files refer to tag [`v1.0`](https://github.com/jgaltidor/twelf_tutorial/tree/v1.0) of twelf_tutorial.
 
 ## Building
