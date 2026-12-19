@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A LaTeX tutorial paper, "A Tutorial on Type Theory, Foundations of Programming Languages, and Formal Verification" (John Altidor). It defines a small language, $\minilang$ (numbers, strings, `+`, `^` concatenation, `let`), gives its grammar, static semantics, and dynamic semantics, proves preservation and progress, and then walks through a Twelf encoding of it.
 
+The README's "The tutorial and its repositories" table appears, word for word except for the "(this repository)" marker, in the READMEs of all three of typetheory_paper, typetheory_slides, and twelf_slides; the twelf_tutorial README has a matching map at its top. If the repos, PDF URLs, or the paper's section numbers (Twelf is section 7) change, update all four.
+
 ## Build
 
 - `make`: runs `pdflatex` → `bibtex` → `pdflatex` ×2 on `type_theory.tex` and produces `type_theory.pdf`

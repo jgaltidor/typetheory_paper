@@ -12,12 +12,18 @@ The paper covers:
 - **Type safety**: proofs of preservation and progress by structural induction
 - **Formal verification**: how MiniLang and its proofs are encoded in the [Twelf](https://twelf.org/) proof assistant, including higher-order abstract syntax and hypothetical judgments
 
-The full Twelf encoding of MiniLang is in a separate repository: [jgaltidor/twelf_tutorial](https://github.com/jgaltidor/twelf_tutorial). Line numbers cited in the paper refer to its [`v1.0`](https://github.com/jgaltidor/twelf_tutorial/tree/v1.0) tag.
+## The tutorial and its repositories
 
-Two slide decks accompany the paper, each with its LaTeX source and released PDF in its own repository:
+The tutorial is split across four repositories. The *type theory tutorial* defines MiniLang and proves its type safety on paper; the *Twelf tutorial* encodes MiniLang and those proofs in Twelf, using the source code in twelf_tutorial.
 
-- [jgaltidor/typetheory_slides](https://github.com/jgaltidor/typetheory_slides) ([PDF](https://jgaltidor.github.io/typetheory_slides/typetheory_slides.pdf)): MiniLang, its semantics, and type safety
-- [jgaltidor/twelf_slides](https://github.com/jgaltidor/twelf_slides) ([PDF](https://jgaltidor.github.io/twelf_slides/twelf_slides.pdf)): the Twelf encoding of MiniLang, in more detail than the paper
+| Repository | Contents | Covers |
+|---|---|---|
+| [typetheory_paper](https://github.com/jgaltidor/typetheory_paper) (this repository) | The paper: [PDF](https://jgaltidor.github.io/typetheory_paper/typetheory_paper.pdf) | Sections 1–6: type theory tutorial; section 7: Twelf tutorial |
+| [typetheory_slides](https://github.com/jgaltidor/typetheory_slides) | Type theory slides: [PDF](https://jgaltidor.github.io/typetheory_slides/typetheory_slides.pdf) | Slides for sections 1–6 of the paper |
+| [twelf_slides](https://github.com/jgaltidor/twelf_slides) | Twelf slides: [PDF](https://jgaltidor.github.io/twelf_slides/twelf_slides.pdf) | Slides for the Twelf tutorial, in more detail than section 7 |
+| [twelf_tutorial](https://github.com/jgaltidor/twelf_tutorial) | Twelf source code | The Twelf encoding of MiniLang and its machine-checked type-safety proofs; start here to run the proofs |
+
+Line numbers that the paper cites in the Twelf files refer to tag [`v1.0`](https://github.com/jgaltidor/twelf_tutorial/tree/v1.0) of twelf_tutorial.
 
 ## Building
 
