@@ -79,6 +79,10 @@ Keep the asset named `typetheory_paper.pdf`: the README above, the [twelf_tutori
 - `my_macros.tex` defines the project's macros and loads its packages.
 - `refs.bib` is the bibliography.
 
+## See also
+
+The same proofs are encoded in two other proof assistants, following the Twelf encoding case by case: [minilang_rocq](https://github.com/jgaltidor/minilang_rocq) (Rocq) and [minilang_lean](https://github.com/jgaltidor/minilang_lean) (Lean 4).
+
 ## License
 
 The paper (its text, figures, and LaTeX source) is copyright John Altidor and licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0); see [`LICENSE`](LICENSE). You may share and adapt it, including commercially, as long as you give appropriate credit.
